@@ -1,0 +1,10 @@
+<!-- 立方体：一辺 72 mm、100 g（ghand の cube_face_up シーンの立方体と同じ大きさ・重さ・摩擦） -->
+<mujoco model="cube">
+  <worldbody>
+    <body name="cube">
+      <geom type="box" size="0.036 0.036 0.036" mass="0.1" friction="1.4 0.04 0.002" rgba="0.90 0.16 0.16 1"/>
+      <!-- 回転が見えるように上面に付けた印（見た目だけ） -->
+      <geom type="box" size="0.03 0.004 0.0005" pos="0 0 0.036" contype="0" conaffinity="0" mass="0" rgba="1 1 1 1"/>
+    </body>
+  </worldbody>
+</mujoco>

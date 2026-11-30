@@ -1,0 +1,9 @@
+[project]
+name = "geniac-inhand-policy"
+version = "0.1.0"
+description = "In-hand 物体操作チャレンジに提出する方策"
+requires-python = ">=3.11,<3.13"
+# 方策を動かすのに要る依存。評価では、ここに書いたものだけを入れる
+dependencies = [
+    "numpy>=2.0",
+]

@@ -1,0 +1,10 @@
+<!-- 円柱：直径 60 mm、高さ 70 mm、100 g。底面を下にして置く -->
+<mujoco model="cylinder">
+  <worldbody>
+    <body name="cylinder">
+      <geom type="cylinder" size="0.03 0.035" mass="0.1" friction="1.4 0.04 0.002" rgba="0.10 0.42 0.86 1"/>
+      <!-- 回転が見えるように上面に付けた印（見た目だけ） -->
+      <geom type="box" size="0.025 0.004 0.0005" pos="0 0 0.035" contype="0" conaffinity="0" mass="0" rgba="1 1 1 1"/>
+    </body>
+  </worldbody>
+</mujoco>

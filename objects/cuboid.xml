@@ -1,0 +1,10 @@
+<!-- 直方体：80 × 50 × 40 mm、80 g。いちばん広い面を下にして置く -->
+<mujoco model="cuboid">
+  <worldbody>
+    <body name="cuboid">
+      <geom type="box" size="0.04 0.025 0.02" mass="0.08" friction="1.4 0.04 0.002" rgba="0.94 0.78 0.12 1"/>
+      <!-- 回転が見えるように上面に付けた印（見た目だけ） -->
+      <geom type="box" size="0.035 0.004 0.0005" pos="0 0 0.02" contype="0" conaffinity="0" mass="0" rgba="1 1 1 1"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,19 @@
+[project]
+name = "geniac-inhand-baseline"
+version = "0.1.0"
+description = "In-hand 物体操作チャレンジの強化学習のベースライン"
+requires-python = ">=3.11,<3.13"
+# 方策を動かすのに要る依存。評価では、ここに書いたものだけを入れる
+dependencies = [
+    "numpy>=2.0",
+    "torch>=2.6",
+]
+
+[dependency-groups]
+# 学習にだけ使う依存。評価では入れない
+train = [
+    "geniac-inhand-challenge",
+]
+
+[tool.uv.sources]
+geniac-inhand-challenge = { path = "..", editable = true }

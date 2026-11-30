@@ -1,0 +1,27 @@
+[project]
+name = "geniac-inhand-challenge"
+version = "0.1.0"
+description = "多指ロボットハンドによるIn-hand物体操作チャレンジ：Simから実機へ（GENIAC-PRIZE 2026 自由参加課題）"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "ghand[sim]==0.1.0",
+    # 物理の計算結果は MuJoCo のバージョンで変わるので、ghand と合わせて固定する
+    "mujoco==3.13.0",
+    "gymnasium>=1.4.0",
+    "filelock>=4.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sim"]
