@@ -1,6 +1,6 @@
 # 実機の動作確認
 
-決勝に進んだチームは、LEAP Hand V1 Kaizen を受け取ったら、受け取った日の翌日までに、この手順で動作を確認し、結果を事務局に報告してください（ルールブック R4.2）。
+決勝に進んだチームは、LEAP V1 Kaizen を受け取ったら、受け取った日の翌日までに、この手順で動作を確認し、結果を事務局に報告してください（ルールブック R4.2）。
 
 ここに書いていない操作や詳しい設定は、[ghand のハードウェアのセットアップ](https://github.com/algomatic-dynamics/ghand/blob/main/docs/en/getting-started/hardware-setup.md)を参照してください。
 

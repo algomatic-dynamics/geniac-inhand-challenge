@@ -1,4 +1,4 @@
-"""予選の環境：手のひらを上に向けた LEAP Hand V1 Kaizen の上で、物体を回し続ける。
+"""予選の環境：手のひらを上に向けた LEAP V1 Kaizen の上で、物体を回し続ける。
 
 ghand の MuJoCo のシーン（cube_face_up）から立方体を外し、objects/ の物体に差し替えて使う。
 """

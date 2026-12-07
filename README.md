@@ -17,7 +17,7 @@
   <img alt="決勝 実機のハンドを貸与" src="https://img.shields.io/badge/%E6%B1%BA%E5%8B%9D-%E5%AE%9F%E6%A9%9F%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%89%E3%82%92%E8%B2%B8%E4%B8%8E-8250DF?style=for-the-badge">
 </p>
 
-LEAP Hand V1 Kaizen の手のひらに、物体がひとつ。16関節の指で持ち替えながら、落とさずに回し続けてください。
+LEAP V1 Kaizen の手のひらに、物体がひとつ。16関節の指で持ち替えながら、落とさずに回し続けてください。
 
 予選はシミュレーションで方策を鍛えて、リーダーボードで競います。上位3チームは本物のハンドを受け取り、その方策を実機に持ち込みます。最後は、事務局のハンドで実機の性能を計測し、技術レポートと合わせて順位を決めます。
 
@@ -36,7 +36,7 @@ LEAP Hand V1 Kaizen の手のひらに、物体がひとつ。16関節の指で�
 
 ## このチャレンジの魅力
 
-- **本物の多指ハンドを動かせる**　決勝に進んだ3チームには、LEAP Hand V1 Kaizen を1台お貸しします。最終審査では、事務局の基準機で実機の性能を計測します。
+- **本物の多指ハンドを動かせる**　決勝に進んだ3チームには、LEAP V1 Kaizen を1台お貸しします。最終審査では、事務局の基準機で実機の性能を計測します。
 - **GPU は用意します**　学習用の計算資源は事務局が提供します。手元に GPU がなくても参加できます。
 - **Sim2Real を最後までやり切る**　シミュレーションで学習した方策を、実機で動かすところまで取り組めます。未知の物体への汎化も評価します。
 - **経験は問いません**　Python、強化学習、ロボットの経験は問いません。シミュレーション環境と評価スクリプト、強化学習のベースラインを配布します。
@@ -46,7 +46,7 @@ LEAP Hand V1 Kaizen の手のひらに、物体がひとつ。16関節の指で�
 
 | 項目 | 内容 |
 | --- | --- |
-| ハンド | LEAP Hand V1 Kaizen（16関節）。手のひらを上に向けて固定する |
+| ハンド | LEAP V1 Kaizen（16関節）。手のひらを上に向けて固定する |
 | やること | 手のひらに置いた物体を、手のひらの法線まわりに回し続ける（上から見て反時計回り） |
 | スコア | 1回60秒の試行で、物体を回した角度の合計。落としたら、その試行はそこまで |
 | 物体 | 公開物体3つ（立方体、円柱、直方体）と、事前に知らせない未知物体 |
@@ -64,7 +64,7 @@ LEAP Hand V1 Kaizen の手のひらに、物体がひとつ。16関節の指で�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/step2-dark.png">
-    <img src="assets/step2.png" alt="STEP 2 決勝（上位3チーム・約1週間）：貸し出した LEAP Hand V1 Kaizen で、シミュレーションの方策を実機に移します" width="100%">
+    <img src="assets/step2.png" alt="STEP 2 決勝（上位3チーム・約1週間）：貸し出した LEAP V1 Kaizen で、シミュレーションの方策を実機に移します" width="100%">
   </picture>
 </p>
 <p align="center">
@@ -102,17 +102,17 @@ LEAP Hand V1 Kaizen の手のひらに、物体がひとつ。16関節の指で�
 
 - シミュレーション環境と強化学習のベースライン
 - 学習用の計算資源（GPU）
-- LEAP Hand V1 Kaizen（決勝に進んだチームに1台、郵送でお貸しします。交換用の指先セット付き）
+- LEAP V1 Kaizen（決勝に進んだチームに1台、郵送でお貸しします。交換用の指先セット付き）
 - ハンドの発送と返送の送料
 
 **ご用意いただくもの**
 
-- LEAP Hand V1 Kaizen を USB で接続する PC（チームで1台、OS は問いません）と通信環境
+- LEAP V1 Kaizen を USB で接続する PC（チームで1台、OS は問いません）と通信環境
 - 最終審査の会場までの交通費・宿泊費（各自のご負担となります）
 
 ## まず触ってみる
 
-ハンドの制御とシミュレーションには、LEAP Hand V1 Kaizen の SDK [ghand](https://github.com/algomatic-dynamics/ghand) を使います。ghand のバージョンは `pyproject.toml` で固定しています。
+ハンドの制御とシミュレーションには、LEAP V1 Kaizen の SDK [ghand](https://github.com/algomatic-dynamics/ghand) を使います。ghand のバージョンは `pyproject.toml` で固定しています。
 
 必要なもの：Python 3.11 または 3.12、[uv](https://docs.astral.sh/uv/)
 

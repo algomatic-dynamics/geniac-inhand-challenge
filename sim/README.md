@@ -1,6 +1,6 @@
 # シミュレーション
 
-予選で使うシミュレーション環境です。ghand の MuJoCo のシーン（`cube_face_up`）をもとに、手のひらを上に向けた LEAP Hand V1 Kaizen の上に物体を置き、物体を回し続ける課題を、[Gymnasium](https://gymnasium.farama.org/) の環境として実装しています。
+予選で使うシミュレーション環境です。ghand の MuJoCo のシーン（`cube_face_up`）をもとに、手のひらを上に向けた LEAP V1 Kaizen の上に物体を置き、物体を回し続ける課題を、[Gymnasium](https://gymnasium.farama.org/) の環境として実装しています。
 
 > [!WARNING]
 > 初回公開版です。【仮】と書いた値は、ルールブックで【未定】の項目に入れた仮の値で、キックオフ（1月上旬）までに変わることがあります。課題の設定は [task.py](task.py) にまとめています。
