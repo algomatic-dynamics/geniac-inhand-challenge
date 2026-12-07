@@ -5,6 +5,7 @@
 ## 未リリース
 
 - ハンドの表記を「LEAP V1 Kaizen」に統一した（README、ルールブック、`sim/`、`hardware/` の README、STEP 2 の画像）。ルールの内容は変わらない
+- README のバナー（画像と alt）の「インハンドマニピュレーション」を「in-hand manipulation」にした。ルールの内容は変わらない
 
 ## [v0.1] - 2026-12-02（初回公開版）
 
