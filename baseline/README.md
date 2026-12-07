@@ -44,6 +44,8 @@ uv run --group train python train.py
 uv run eval/evaluate.py baseline
 ```
 
+学習済みの重み（`model.pt`）がないと動きません。重みはキックオフ（1月上旬）で公開します。それまでは、上の「学習する」の手順で `model.pt` を作ってください。
+
 ## 自分の提出に使う
 
 このディレクトリの中身を、チームのリポジトリの直下にコピーします。`pyproject.toml` の `[tool.uv.sources]` の `path` を、手元の競技のリポジトリの場所に書き換えてから、`uv lock` してください。

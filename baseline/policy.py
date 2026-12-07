@@ -14,6 +14,11 @@ WEIGHTS = Path(__file__).resolve().parent / "model.pt"
 class Policy:
     def __init__(self) -> None:
         torch.set_num_threads(1)
+        if not WEIGHTS.exists():
+            raise FileNotFoundError(
+                f"{WEIGHTS} がありません。ベースラインの学習済みの重みは、キックオフ（1月上旬）で公開します。"
+                "それまでは、baseline/README.md の「学習する」の手順で自分で学習させてください。"
+            )
         self.actor = Actor()
         self.actor.load_state_dict(torch.load(WEIGHTS, map_location="cpu")["actor"])
         self.actor.eval()

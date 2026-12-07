@@ -74,7 +74,7 @@ print(info["rotation"])  # 累積回転角（rad）
 | `object_pos` | 物体の位置（m、ワールド座標） |
 | `object_quat` | 物体の姿勢（クォータニオン。w, x, y, z の順） |
 
-観測に含まれない情報（物体の位置や姿勢など）を、学習に使うことはできます。評価のときに方策に渡すことはできません（ルールブック R3.3【案】、R6.6）。物体の状態は、`info` のほかに `env.data` からも読めます。物体の body と freejoint の名前は `object` で、たとえば `env.data.joint("object").qvel` が物体の速度です。
+観測に含まれない情報（物体の位置や姿勢など）を、学習に使うことはできます。評価のときに方策に渡すことはできません（ルールブック R3.3、R6.6）。物体の状態は、`info` のほかに `env.data` からも読めます。物体の body と freejoint の名前は `object` で、たとえば `env.data.joint("object").qvel` が物体の速度です。
 
 ### 回転角の数え方
 
